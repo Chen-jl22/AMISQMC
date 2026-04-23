@@ -1,0 +1,45 @@
+{
+  "source": {
+    "kind": "terminal_output",
+    "terminal_id": "b2d031f4-96af-4af9-934c-9a3e0959e627",
+    "command": "python -u run_new_experiments_for_revision.py --mode paper --seed 2025 --stages mix --resume"
+  },
+  "config": {
+    "mode": "paper",
+    "seed": 2025,
+    "run_id": "d02cb3f5abadd61a",
+    "problem": "MixGaussian",
+    "d": 20,
+    "timesteps": 64,
+    "J": 50,
+    "x_axis": "mean wall-time (s)",
+    "y_axis": "RMSE"
+  },
+  "curves": [
+    {
+      "method": "MC-MAMIS",
+      "points": [
+        {"samplenum": 1024, "rmse": 0.0039092, "mean_runtime_s": 2.837},
+        {"samplenum": 2048, "rmse": 0.00215366, "mean_runtime_s": 5.613},
+        {"samplenum": 4096, "rmse": 0.00196474, "mean_runtime_s": 11.27},
+        {"samplenum": 8192, "rmse": 0.00121058, "mean_runtime_s": 22.35},
+        {"samplenum": 16384, "rmse": 0.000846758, "mean_runtime_s": 44.37},
+        {"samplenum": 32768, "rmse": 0.000699934, "mean_runtime_s": 88.11},
+        {"samplenum": 65536, "rmse": 0.000435989, "mean_runtime_s": 179.5}
+      ]
+    },
+    {
+      "method": "RQMC-MAMIS",
+      "points": [
+        {"samplenum": 1024, "rmse": 5.35112e-05, "mean_runtime_s": 3.004},
+        {"samplenum": 2048, "rmse": 2.27091e-05, "mean_runtime_s": 6.242},
+        {"samplenum": 4096, "rmse": 1.45174e-05, "mean_runtime_s": 12.72},
+        {"samplenum": 8192, "rmse": 7.35248e-06, "mean_runtime_s": 27.14},
+        {"samplenum": 16384, "rmse": 1.04435e-06, "mean_runtime_s": 51.04},
+        {"samplenum": 32768, "rmse": 4.20751e-07, "mean_runtime_s": 100.0},
+        {"samplenum": 65536, "rmse": 1.27053e-07, "mean_runtime_s": 202.9}
+      ]
+    }
+  ],
+  "raw_log_excerpt": "[MixGaussian] d=20 method=MC-MAMIS T=64 J=50\n  - samplenum=1024 ...\n    rmse=0.0039092 mean_rt=2.837s\n  - samplenum=2048 ...\n    rmse=0.00215366 mean_rt=5.613s\n  - samplenum=4096 ...\n    rmse=0.00196474 mean_rt=11.27s\n  - samplenum=8192 ...\n    rmse=0.00121058 mean_rt=22.35s\n  - samplenum=16384 ...\n    rmse=0.000846758 mean_rt=44.37s\n  - samplenum=32768 ...\n    rmse=0.000699934 mean_rt=88.11s\n  - samplenum=65536 ...\n    rmse=0.000435989 mean_rt=179.5s\n[MixGaussian] d=20 method=RQMC-MAMIS T=64 J=50\n  - samplenum=1024 ...\n    rmse=5.35112e-05 mean_rt=3.004s\n  - samplenum=2048 ...\n    rmse=2.27091e-05 mean_rt=6.242s\n  - samplenum=4096 ...\n    rmse=1.45174e-05 mean_rt=12.72s\n  - samplenum=8192 ...\n    rmse=7.35248e-06 mean_rt=27.14s\n  - samplenum=16384 ...\n    rmse=1.04435e-06 mean_rt=51.04s\n  - samplenum=32768 ...\n    rmse=4.20751e-07 mean_rt=100s\n  - samplenum=65536 ...\n    rmse=1.27053e-07 mean_rt=202.9s\n"
+}

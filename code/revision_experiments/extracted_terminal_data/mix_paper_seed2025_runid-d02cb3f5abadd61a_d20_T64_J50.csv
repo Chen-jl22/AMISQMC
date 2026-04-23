@@ -1,0 +1,15 @@
+mode,seed,run_id,problem,d,timesteps,J,method,samplenum,rmse,mean_runtime_s
+paper,2025,d02cb3f5abadd61a,MixGaussian,20,64,50,MC-MAMIS,1024,0.0039092,2.837
+paper,2025,d02cb3f5abadd61a,MixGaussian,20,64,50,MC-MAMIS,2048,0.00215366,5.613
+paper,2025,d02cb3f5abadd61a,MixGaussian,20,64,50,MC-MAMIS,4096,0.00196474,11.27
+paper,2025,d02cb3f5abadd61a,MixGaussian,20,64,50,MC-MAMIS,8192,0.00121058,22.35
+paper,2025,d02cb3f5abadd61a,MixGaussian,20,64,50,MC-MAMIS,16384,0.000846758,44.37
+paper,2025,d02cb3f5abadd61a,MixGaussian,20,64,50,MC-MAMIS,32768,0.000699934,88.11
+paper,2025,d02cb3f5abadd61a,MixGaussian,20,64,50,MC-MAMIS,65536,0.000435989,179.5
+paper,2025,d02cb3f5abadd61a,MixGaussian,20,64,50,RQMC-MAMIS,1024,5.35112e-05,3.004
+paper,2025,d02cb3f5abadd61a,MixGaussian,20,64,50,RQMC-MAMIS,2048,2.27091e-05,6.242
+paper,2025,d02cb3f5abadd61a,MixGaussian,20,64,50,RQMC-MAMIS,4096,1.45174e-05,12.72
+paper,2025,d02cb3f5abadd61a,MixGaussian,20,64,50,RQMC-MAMIS,8192,7.35248e-06,27.14
+paper,2025,d02cb3f5abadd61a,MixGaussian,20,64,50,RQMC-MAMIS,16384,1.04435e-06,51.04
+paper,2025,d02cb3f5abadd61a,MixGaussian,20,64,50,RQMC-MAMIS,32768,4.20751e-07,100.0
+paper,2025,d02cb3f5abadd61a,MixGaussian,20,64,50,RQMC-MAMIS,65536,1.27053e-07,202.9

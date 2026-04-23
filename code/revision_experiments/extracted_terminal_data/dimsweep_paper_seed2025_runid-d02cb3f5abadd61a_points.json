@@ -1,0 +1,424 @@
+{
+  "meta": {
+    "run_id": "d02cb3f5abadd61a",
+    "T": 64,
+    "J": 50,
+    "n_points": 56,
+    "methods": [
+      "MC-MAMIS",
+      "RQMC-MAMIS"
+    ],
+    "dims": [
+      5,
+      10,
+      20,
+      50
+    ],
+    "samplenums": [
+      1024,
+      2048,
+      4096,
+      8192,
+      16384,
+      32768,
+      65536
+    ],
+    "seed": 2025,
+    "mode": "paper",
+    "raw_file": "revision_experiments/extracted_terminal_data/dimsweep_paper_seed2025_runid-d02cb3f5abadd61a_raw.txt"
+  },
+  "points": [
+    {
+      "d": 5,
+      "method": "MC-MAMIS",
+      "samplenum": 1024,
+      "rmse": 0.00375655,
+      "mean_runtime_s": 1.131
+    },
+    {
+      "d": 5,
+      "method": "MC-MAMIS",
+      "samplenum": 2048,
+      "rmse": 0.00275364,
+      "mean_runtime_s": 2.264
+    },
+    {
+      "d": 5,
+      "method": "MC-MAMIS",
+      "samplenum": 4096,
+      "rmse": 0.00183873,
+      "mean_runtime_s": 4.418
+    },
+    {
+      "d": 5,
+      "method": "MC-MAMIS",
+      "samplenum": 8192,
+      "rmse": 0.00118129,
+      "mean_runtime_s": 8.947
+    },
+    {
+      "d": 5,
+      "method": "MC-MAMIS",
+      "samplenum": 16384,
+      "rmse": 0.00107434,
+      "mean_runtime_s": 19.64
+    },
+    {
+      "d": 5,
+      "method": "MC-MAMIS",
+      "samplenum": 32768,
+      "rmse": 0.000683449,
+      "mean_runtime_s": 36.66
+    },
+    {
+      "d": 5,
+      "method": "MC-MAMIS",
+      "samplenum": 65536,
+      "rmse": 0.000542167,
+      "mean_runtime_s": 72.43
+    },
+    {
+      "d": 5,
+      "method": "RQMC-MAMIS",
+      "samplenum": 1024,
+      "rmse": 2.30912e-05,
+      "mean_runtime_s": 1.203
+    },
+    {
+      "d": 5,
+      "method": "RQMC-MAMIS",
+      "samplenum": 2048,
+      "rmse": 9.21105e-06,
+      "mean_runtime_s": 2.396
+    },
+    {
+      "d": 5,
+      "method": "RQMC-MAMIS",
+      "samplenum": 4096,
+      "rmse": 3.51268e-06,
+      "mean_runtime_s": 4.538
+    },
+    {
+      "d": 5,
+      "method": "RQMC-MAMIS",
+      "samplenum": 8192,
+      "rmse": 1.63219e-06,
+      "mean_runtime_s": 9.099
+    },
+    {
+      "d": 5,
+      "method": "RQMC-MAMIS",
+      "samplenum": 16384,
+      "rmse": 6.25991e-07,
+      "mean_runtime_s": 18.06
+    },
+    {
+      "d": 5,
+      "method": "RQMC-MAMIS",
+      "samplenum": 32768,
+      "rmse": 3.02417e-07,
+      "mean_runtime_s": 36.46
+    },
+    {
+      "d": 5,
+      "method": "RQMC-MAMIS",
+      "samplenum": 65536,
+      "rmse": 1.23572e-07,
+      "mean_runtime_s": 73.03
+    },
+    {
+      "d": 10,
+      "method": "MC-MAMIS",
+      "samplenum": 1024,
+      "rmse": 0.00402066,
+      "mean_runtime_s": 1.785
+    },
+    {
+      "d": 10,
+      "method": "MC-MAMIS",
+      "samplenum": 2048,
+      "rmse": 0.0023967,
+      "mean_runtime_s": 3.611
+    },
+    {
+      "d": 10,
+      "method": "MC-MAMIS",
+      "samplenum": 4096,
+      "rmse": 0.00200685,
+      "mean_runtime_s": 7.077
+    },
+    {
+      "d": 10,
+      "method": "MC-MAMIS",
+      "samplenum": 8192,
+      "rmse": 0.00126672,
+      "mean_runtime_s": 14.02
+    },
+    {
+      "d": 10,
+      "method": "MC-MAMIS",
+      "samplenum": 16384,
+      "rmse": 0.000990187,
+      "mean_runtime_s": 28.22
+    },
+    {
+      "d": 10,
+      "method": "MC-MAMIS",
+      "samplenum": 32768,
+      "rmse": 0.000789059,
+      "mean_runtime_s": 56.11
+    },
+    {
+      "d": 10,
+      "method": "MC-MAMIS",
+      "samplenum": 65536,
+      "rmse": 0.000497689,
+      "mean_runtime_s": 97.26
+    },
+    {
+      "d": 10,
+      "method": "RQMC-MAMIS",
+      "samplenum": 1024,
+      "rmse": 2.71557e-05,
+      "mean_runtime_s": 1.534
+    },
+    {
+      "d": 10,
+      "method": "RQMC-MAMIS",
+      "samplenum": 2048,
+      "rmse": 1.20526e-05,
+      "mean_runtime_s": 3.128
+    },
+    {
+      "d": 10,
+      "method": "RQMC-MAMIS",
+      "samplenum": 4096,
+      "rmse": 4.26e-06,
+      "mean_runtime_s": 6.187
+    },
+    {
+      "d": 10,
+      "method": "RQMC-MAMIS",
+      "samplenum": 8192,
+      "rmse": 1.93316e-06,
+      "mean_runtime_s": 12.29
+    },
+    {
+      "d": 10,
+      "method": "RQMC-MAMIS",
+      "samplenum": 16384,
+      "rmse": 6.11657e-07,
+      "mean_runtime_s": 24.84
+    },
+    {
+      "d": 10,
+      "method": "RQMC-MAMIS",
+      "samplenum": 32768,
+      "rmse": 3.06177e-07,
+      "mean_runtime_s": 49.55
+    },
+    {
+      "d": 10,
+      "method": "RQMC-MAMIS",
+      "samplenum": 65536,
+      "rmse": 1.11128e-07,
+      "mean_runtime_s": 98.78
+    },
+    {
+      "d": 20,
+      "method": "MC-MAMIS",
+      "samplenum": 1024,
+      "rmse": 0.00405957,
+      "mean_runtime_s": 2.694
+    },
+    {
+      "d": 20,
+      "method": "MC-MAMIS",
+      "samplenum": 2048,
+      "rmse": 0.00281755,
+      "mean_runtime_s": 5.523
+    },
+    {
+      "d": 20,
+      "method": "MC-MAMIS",
+      "samplenum": 4096,
+      "rmse": 0.00182745,
+      "mean_runtime_s": 11.04
+    },
+    {
+      "d": 20,
+      "method": "MC-MAMIS",
+      "samplenum": 8192,
+      "rmse": 0.00146492,
+      "mean_runtime_s": 22.18
+    },
+    {
+      "d": 20,
+      "method": "MC-MAMIS",
+      "samplenum": 16384,
+      "rmse": 0.000898682,
+      "mean_runtime_s": 44.05
+    },
+    {
+      "d": 20,
+      "method": "MC-MAMIS",
+      "samplenum": 32768,
+      "rmse": 0.000805948,
+      "mean_runtime_s": 87.9
+    },
+    {
+      "d": 20,
+      "method": "MC-MAMIS",
+      "samplenum": 65536,
+      "rmse": 0.000475733,
+      "mean_runtime_s": 176.8
+    },
+    {
+      "d": 20,
+      "method": "RQMC-MAMIS",
+      "samplenum": 1024,
+      "rmse": 5.63825e-05,
+      "mean_runtime_s": 2.827
+    },
+    {
+      "d": 20,
+      "method": "RQMC-MAMIS",
+      "samplenum": 2048,
+      "rmse": 2.62571e-05,
+      "mean_runtime_s": 5.641
+    },
+    {
+      "d": 20,
+      "method": "RQMC-MAMIS",
+      "samplenum": 4096,
+      "rmse": 1.29467e-05,
+      "mean_runtime_s": 11.21
+    },
+    {
+      "d": 20,
+      "method": "RQMC-MAMIS",
+      "samplenum": 8192,
+      "rmse": 6.79276e-06,
+      "mean_runtime_s": 22.6
+    },
+    {
+      "d": 20,
+      "method": "RQMC-MAMIS",
+      "samplenum": 16384,
+      "rmse": 8.95563e-07,
+      "mean_runtime_s": 45.0
+    },
+    {
+      "d": 20,
+      "method": "RQMC-MAMIS",
+      "samplenum": 32768,
+      "rmse": 4.16562e-07,
+      "mean_runtime_s": 89.72
+    },
+    {
+      "d": 20,
+      "method": "RQMC-MAMIS",
+      "samplenum": 65536,
+      "rmse": 1.44224e-07,
+      "mean_runtime_s": 181.6
+    },
+    {
+      "d": 50,
+      "method": "MC-MAMIS",
+      "samplenum": 1024,
+      "rmse": 0.279184,
+      "mean_runtime_s": 8.614
+    },
+    {
+      "d": 50,
+      "method": "MC-MAMIS",
+      "samplenum": 2048,
+      "rmse": 0.102733,
+      "mean_runtime_s": 17.37
+    },
+    {
+      "d": 50,
+      "method": "MC-MAMIS",
+      "samplenum": 4096,
+      "rmse": 0.00411714,
+      "mean_runtime_s": 35.4
+    },
+    {
+      "d": 50,
+      "method": "MC-MAMIS",
+      "samplenum": 8192,
+      "rmse": 0.00145574,
+      "mean_runtime_s": 73.03
+    },
+    {
+      "d": 50,
+      "method": "MC-MAMIS",
+      "samplenum": 16384,
+      "rmse": 0.000846898,
+      "mean_runtime_s": 150.3
+    },
+    {
+      "d": 50,
+      "method": "MC-MAMIS",
+      "samplenum": 32768,
+      "rmse": 0.0006715,
+      "mean_runtime_s": 314.1
+    },
+    {
+      "d": 50,
+      "method": "MC-MAMIS",
+      "samplenum": 65536,
+      "rmse": 0.000461518,
+      "mean_runtime_s": 750.6
+    },
+    {
+      "d": 50,
+      "method": "RQMC-MAMIS",
+      "samplenum": 1024,
+      "rmse": 0.138674,
+      "mean_runtime_s": 8.84
+    },
+    {
+      "d": 50,
+      "method": "RQMC-MAMIS",
+      "samplenum": 2048,
+      "rmse": 0.010179,
+      "mean_runtime_s": 17.44
+    },
+    {
+      "d": 50,
+      "method": "RQMC-MAMIS",
+      "samplenum": 4096,
+      "rmse": 0.000123872,
+      "mean_runtime_s": 34.97
+    },
+    {
+      "d": 50,
+      "method": "RQMC-MAMIS",
+      "samplenum": 8192,
+      "rmse": 9.42267e-05,
+      "mean_runtime_s": 71.29
+    },
+    {
+      "d": 50,
+      "method": "RQMC-MAMIS",
+      "samplenum": 16384,
+      "rmse": 6.91204e-05,
+      "mean_runtime_s": 146.0
+    },
+    {
+      "d": 50,
+      "method": "RQMC-MAMIS",
+      "samplenum": 32768,
+      "rmse": 4.45029e-06,
+      "mean_runtime_s": 324.9
+    },
+    {
+      "d": 50,
+      "method": "RQMC-MAMIS",
+      "samplenum": 65536,
+      "rmse": 2.12924e-06,
+      "mean_runtime_s": 779.9
+    }
+  ]
+}
